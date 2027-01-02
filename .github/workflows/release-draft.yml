@@ -36,6 +36,6 @@ jobs:
       - name: Get Release URL
         run: |
           echo "${RELEASE_URL}"
-          echo "${RELEASE_URL}" >> $GITHUB_STEP_SUMMARY
+          echo "${RELEASE_URL}" >> "$GITHUB_STEP_SUMMARY"
         env:
           RELEASE_URL: ${{ steps.release-drafter.outputs.html_url }}
